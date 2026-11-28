@@ -126,13 +126,18 @@
   changed_when: false
 
 
-######## Hyprpicker ##########
+######## Hyprpicker and Screenshot Tools ##########
 
 - name: Install Hyprpicker
   become: true
   community.general.pacman:
     name:
       - hyprpicker
+      - grim # Screenshot
+      - slurp # Screenshot
+      - wl-clipboard # Screenshot
+      - libnotify # Screenshot
+      - hyprshot # Screenshot
     state: present
 
 
