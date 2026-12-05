@@ -31,3 +31,8 @@ package_list_programming_language:
     type: CLI
     managers:
       PACMAN: terraform
+
+  - name: plantuml
+    type: CLI
+    managers:
+      BREW: plantuml
