@@ -39,6 +39,11 @@ package_list_app_work:
       BREW: intellij-idea
       PACMAN: intellij-idea-community-edition
 
+  - name: Drawio
+    type: GUI_APP
+    managers:
+      FLATPAK: drawio
+
   # - name: Ghostty
   #   type: GUI_APP
   #   managers:
