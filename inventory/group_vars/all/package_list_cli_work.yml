@@ -131,6 +131,11 @@ package_list_cli_work:
       BREW: kopia
       PACMAN: kopia
 
+  - name: Velero (Backup Manager)
+    type: CLI
+    managers:
+      BREW: velero
+
 # For when I do Tmux: https://youtu.be/jcrE1qrm_e8?si=N85YvBCLy-odLRSY
 
 # ------ Interesting ---------
