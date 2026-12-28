@@ -18,13 +18,6 @@ package_list_app_work:
   #   managers:
   #     NIX: nixpkgs.lens
 
-  - name: Gitkraken
-    type: GUI_APP
-    managers:
-      FLATPAK: com.axosoft.GitKraken
-      BREW: gitkraken
-      PACMAN: gitkraken
-
   - name: FreeLens
     type: GUI_APP
     managers:

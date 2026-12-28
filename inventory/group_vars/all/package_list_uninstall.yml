@@ -17,3 +17,10 @@ package_list_uninstall:
       BREW: neovim
       PACMAN: neovim
     configure: neovim
+
+  - name: Gitkraken
+    type: GUI_APP
+    managers:
+      FLATPAK: com.axosoft.GitKraken
+      BREW: gitkraken
+      PACMAN: gitkraken
