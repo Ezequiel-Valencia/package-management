@@ -7,9 +7,3 @@ package_list_ai:
       BREW: opencode
       PACMAN: opencode
     configure: opencode
-
-  - name: ClaudCode
-    type: CLI
-    managers:
-      BREW: claude-code
-      PACMAN: claude-code
